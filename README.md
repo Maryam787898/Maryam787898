@@ -42,9 +42,8 @@
 
   ### 📈 GitHub Stats & Streak
 
-  <img height="185" src="https://github-readme-stats.athul.dev/api/top-langs/?username=Maryam787898&layout=compact&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="Top Languages" />
-
-  <img height="185" src="https://github-readme-stats.athul.dev/api?username=Maryam787898&show_icons=true&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="GitHub Stats" />
+  ![Followers](https://img.shields.io/github/followers/Maryam787898?style=for-the-badge&color=2ec4b6&labelColor=1a1b27)
+  ![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=2ec4b6&labelColor=1a1b27&label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FMaryam787898)
 
   <br/><br/>
 
