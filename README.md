@@ -42,9 +42,9 @@
 
   ### 📈 GitHub Stats & Streak
 
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maryam787898&layout=compact&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="Top Languages" />
+  <img height="185" src="https://github-readme-stats.athul.dev/api/top-langs/?username=Maryam787898&layout=compact&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="Top Languages" />
 
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=Maryam787898&show_icons=true&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="GitHub Stats" />
+  <img height="185" src="https://github-readme-stats.athul.dev/api?username=Maryam787898&show_icons=true&theme=tokyonight&hide_border=true&title_color=2ec4b6&icon_color=2ec4b6" alt="GitHub Stats" />
 
   <br/><br/>
 
